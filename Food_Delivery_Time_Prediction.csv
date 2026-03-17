@@ -1,0 +1,101 @@
+Order_ID,Distance,Order_Cost,Weather,Traffic,Vehicle_Type,Restaurant_Type,Preparation_Time,Delivery_Time
+ORD001,29.29,1779.21,Cloudy,Heavy,Bicycle,Bakery,53.9,85.33
+ORD002,18.03,547.54,Foggy,Heavy,Bicycle,Fast Food,25.02,49.62
+ORD003,15.76,588.74,Foggy,Moderate,Car,Fast Food,13.54,35.78
+ORD004,5.04,960.06,Rainy,Light,Scooter,Bakery,12.7,23.41
+ORD005,8.7,1104.37,Clear,Light,Scooter,Fast Food,50.12,58.88
+ORD006,27.19,2019.97,Storm,Light,Scooter,Bakery,39.56,70.38
+ORD007,2.67,991.79,Storm,Moderate,Bicycle,Fine Dining,42.69,42.85
+ORD008,15.18,1688.55,Clear,Moderate,Bike,Fast Food,21.45,44.81
+ORD009,16.77,2957.09,Clear,Moderate,Car,Street Food,37.1,63.03
+ORD010,28.17,369.16,Storm,Heavy,Bicycle,Cafe,55.4,92.14
+ORD011,17.67,2662.49,Rainy,Light,Bike,Bakery,24.17,46.75
+ORD012,26.52,994.69,Foggy,Heavy,Bike,Cafe,59.16,94.01
+ORD013,25.18,2777.92,Cloudy,Light,Bicycle,Street Food,58.92,91.32
+ORD014,4.82,2877.76,Foggy,Light,Car,Bakery,55.52,57.34
+ORD015,21.86,700.23,Storm,Light,Car,Fast Food,32.32,59.41
+ORD016,19.41,2303.76,Storm,Moderate,Bike,Fine Dining,27.95,53.63
+ORD017,3.85,597.05,Foggy,Heavy,Car,Street Food,13.9,26.59
+ORD018,28.15,815.92,Clear,Heavy,Car,Bakery,24.81,65.69
+ORD019,17.23,2855.94,Cloudy,Heavy,Scooter,Fine Dining,51.22,74.74
+ORD020,12.35,219.35,Foggy,Light,Car,Fine Dining,58.36,67.04
+ORD021,24.9,302.83,Clear,Light,Bike,Cafe,41.66,68.37
+ORD022,10.09,2724.61,Rainy,Heavy,Car,Fine Dining,24.43,41.6
+ORD023,3.07,262.94,Foggy,Moderate,Car,Fine Dining,17.33,23.5
+ORD024,22.37,378.54,Cloudy,Light,Bicycle,Fine Dining,10.76,43.57
+ORD025,15.67,2099.23,Storm,Light,Car,Fast Food,31.36,49.31
+ORD026,16.35,1696.19,Foggy,Moderate,Car,Fast Food,57.35,73.65
+ORD027,12.07,2854.05,Cloudy,Light,Bike,Bakery,41.18,62.27
+ORD028,21.76,2982.44,Cloudy,Moderate,Bike,Fast Food,30.17,61.49
+ORD029,13.63,639.15,Clear,Light,Bicycle,Cafe,50.38,69.34
+ORD030,17.76,1223.66,Clear,Heavy,Bicycle,Street Food,53.18,77.21
+ORD031,2.75,1186.51,Clear,Light,Bicycle,Fast Food,34.88,37.06
+ORD032,12.71,1677.73,Cloudy,Light,Car,Cafe,49.7,67.34
+ORD033,28.24,1104.32,Cloudy,Light,Scooter,Cafe,16.52,58.77
+ORD034,27.4,2761.32,Foggy,Heavy,Bike,Street Food,50.16,86.58
+ORD035,20.92,1692.77,Storm,Moderate,Car,Bakery,21.83,52.84
+ORD036,23.99,498.49,Storm,Heavy,Bicycle,Bakery,19.76,52.69
+ORD037,10.11,2648.24,Foggy,Light,Car,Bakery,58.4,66.17
+ORD038,6.87,1142.51,Rainy,Heavy,Bicycle,Fast Food,32.66,43.13
+ORD039,22.52,589.51,Cloudy,Heavy,Car,Fast Food,39.75,67.58
+ORD040,29.72,1325.74,Rainy,Light,Bike,Street Food,56.86,91.99
+ORD041,16.7,2292.99,Cloudy,Light,Bike,Cafe,11.43,39.29
+ORD042,18.54,1058.06,Foggy,Moderate,Car,Street Food,35.73,58.32
+ORD043,14.21,667.41,Rainy,Heavy,Bicycle,Cafe,49.33,69.23
+ORD044,21.22,2361.17,Cloudy,Heavy,Car,Street Food,57.01,76.1
+ORD045,11.7,2624.38,Storm,Moderate,Car,Fine Dining,55.32,63.74
+ORD046,4.57,2041.14,Foggy,Light,Bicycle,Bakery,10.99,28.14
+ORD047,11.25,1026.04,Rainy,Light,Bike,Fast Food,58.47,71.76
+ORD048,0.55,1830.03,Storm,Light,Bike,Fine Dining,29.62,36.24
+ORD049,15.76,2736.85,Cloudy,Light,Scooter,Cafe,51.65,73.15
+ORD050,12.9,2504.65,Storm,Moderate,Scooter,Fine Dining,30.84,47.12
+ORD051,15.57,2440.86,Cloudy,Heavy,Bicycle,Bakery,38.6,59.39
+ORD052,1.69,1293.08,Foggy,Light,Scooter,Bakery,24.64,33.3
+ORD053,4.78,1645.44,Clear,Light,Bicycle,Fine Dining,33.68,41.17
+ORD054,10.22,1827.87,Rainy,Heavy,Bicycle,Cafe,34.75,48.25
+ORD055,9.94,265.49,Clear,Light,Bike,Cafe,43.67,53.35
+ORD056,9.82,957.7,Clear,Heavy,Bike,Bakery,32.36,44.89
+ORD057,18.61,783.67,Storm,Light,Car,Fast Food,26.64,51.82
+ORD058,24.98,2253.77,Storm,Moderate,Scooter,Fine Dining,36.81,65.4
+ORD059,8.12,2875.97,Clear,Moderate,Bicycle,Bakery,58.11,68.79
+ORD060,1.16,2850.01,Foggy,Moderate,Bike,Street Food,24.37,29.91
+ORD061,22.14,1598.24,Storm,Heavy,Bike,Street Food,14.34,51.99
+ORD062,11.53,1917.0,Foggy,Heavy,Bicycle,Bakery,14.57,34.37
+ORD063,29.49,392.31,Clear,Heavy,Scooter,Fast Food,48.39,84.98
+ORD064,2.59,2690.69,Clear,Heavy,Bicycle,Bakery,45.04,44.94
+ORD065,4.63,2491.06,Cloudy,Moderate,Bicycle,Cafe,48.19,56.66
+ORD066,23.93,1186.5,Clear,Light,Bicycle,Cafe,22.73,54.5
+ORD067,7.46,2972.59,Clear,Heavy,Scooter,Cafe,28.53,42.35
+ORD068,10.09,2828.21,Foggy,Moderate,Bicycle,Fast Food,48.89,56.73
+ORD069,3.29,683.92,Storm,Moderate,Scooter,Cafe,41.49,45.57
+ORD070,16.96,1287.4,Clear,Moderate,Car,Fast Food,33.88,56.26
+ORD071,1.0,2084.14,Cloudy,Moderate,Bicycle,Fast Food,17.05,25.3
+ORD072,25.6,917.25,Storm,Heavy,Bike,Fine Dining,50.48,83.72
+ORD073,25.36,875.99,Storm,Light,Scooter,Bakery,56.5,86.83
+ORD074,20.5,2432.33,Storm,Light,Car,Street Food,40.12,63.76
+ORD075,18.72,1599.15,Rainy,Light,Scooter,Cafe,32.7,56.58
+ORD076,20.24,2038.53,Foggy,Heavy,Car,Cafe,56.58,77.45
+ORD077,29.69,405.88,Foggy,Light,Bike,Fine Dining,33.85,77.32
+ORD078,20.78,2455.68,Foggy,Light,Car,Fast Food,24.47,52.78
+ORD079,14.02,1467.37,Cloudy,Heavy,Bicycle,Cafe,11.38,40.54
+ORD080,27.45,2313.44,Foggy,Light,Car,Fine Dining,45.9,79.41
+ORD081,18.09,313.31,Storm,Light,Bike,Fine Dining,14.03,45.59
+ORD082,27.66,1218.17,Foggy,Heavy,Bike,Cafe,31.16,68.82
+ORD083,15.35,1323.99,Storm,Light,Car,Street Food,44.17,61.84
+ORD084,15.86,2386.85,Clear,Moderate,Bike,Bakery,38.48,59.71
+ORD085,10.43,2627.09,Clear,Moderate,Scooter,Street Food,16.59,31.95
+ORD086,18.92,2375.34,Cloudy,Moderate,Bicycle,Street Food,34.54,55.88
+ORD087,16.87,2073.21,Cloudy,Moderate,Car,Bakery,58.83,75.19
+ORD088,28.64,1401.08,Foggy,Heavy,Bicycle,Fast Food,49.61,79.55
+ORD089,5.0,1671.16,Cloudy,Light,Car,Cafe,33.04,38.34
+ORD090,6.58,855.18,Cloudy,Light,Car,Fine Dining,29.28,45.77
+ORD091,4.19,2333.41,Storm,Moderate,Car,Fast Food,45.98,53.19
+ORD092,23.77,2049.16,Rainy,Heavy,Scooter,Cafe,14.58,47.22
+ORD093,25.66,2322.51,Cloudy,Heavy,Bicycle,Fast Food,31.12,65.43
+ORD094,21.42,2986.72,Rainy,Light,Bike,Cafe,10.9,41.74
+ORD095,4.31,1450.41,Foggy,Heavy,Car,Fast Food,54.23,54.12
+ORD096,8.7,1102.2,Clear,Light,Bike,Street Food,59.25,67.48
+ORD097,16.15,231.12,Rainy,Moderate,Bike,Street Food,22.53,42.47
+ORD098,3.49,753.41,Cloudy,Light,Car,Fast Food,26.91,36.36
+ORD099,18.56,2836.27,Rainy,Moderate,Car,Bakery,43.35,70.18
+ORD100,13.17,2609.93,Cloudy,Heavy,Scooter,Cafe,28.84,46.64
